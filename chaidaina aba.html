@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Products - Gardenia Bakery</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  background-color: #fff9f4;
+  color: #333;
+}
+
+ header {
+  height: 10vh;
+  color: white;
+  text-align: center;
+  position: relative;
+} 
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: rgba(0,0,0,0.5);
+}
+
+.logo {
+    
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: orangered;
+}
+
+.hero p{
+margin-bottom: 10px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 0px;
+}
+    section {
+  padding: 50px auto;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+
+}
+
+
+
+.product-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  max-width: 300px;
+  height: 300px;
+}
+
+
+.product-card img {
+  width: 200px;
+  border-radius: 10px;
+  height: 200px;
+
+}
+
+footer {
+  background: #f4a261;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-left: 20px;
+}
+
+.nav-icons a {
+  position: relative;
+  color: chocolate;
+  font-size: 22px;
+  text-decoration: none;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">
+        <div class="logo">
+            <a href="gard.html">
+         <img src="pics/GBlogo.png" alt="Gardenia Logo" style="height: 80px;" /> </a>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="gard.html">Home</a></li>
+      <li><a href="product.html">Products</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-icons">
+  <a href="cart.html" class="cart-icon">
+    <i class="fas fa-shopping-cart"></i>
+    <span class="cart-count">0</span>
+  </a>
+  <a href="profile.html" class="profile-icon">
+    <i class="fas fa-user"></i>
+  </a>
+</div>
+  </nav>
+
+  <header>
+    <h1 style="font-size: 2.5rem; color: #b85e4b;">Our Products</h1>
+    <p>Explore our handcrafted bakery items by category.</p>
+  </header>
+
+  <section id="products">
+    <!-- Basic Items -->
+    <div class="category-section">
+      <h2>Basic Items</h2>
+      <div class="product-grid">
+        <div class="product-card"><img src="pics/bread.jpg" alt="Daily bread"><h3>Daily Bread</h3><p>Rs.60</p></div>
+        <div class="product-card"><img src="pics/donut.jpeg" alt="Donut"><h3>Donut</h3><p>Rs.60</p></div>
+        <div class="product-card"><img src="pics/burgerbun.webp" alt="Burger-bun"><h3>Burger Bun</h3><p>Rs.60</p></div>
+        <div class="product-card"><img src="pics/sweet-bun.jpg" alt="Sweet Bun"><h3>Sweet Bun</h3><p>Rs.20</p></div>
+        <div class="product-card"><img src="pics/bun.png" alt="Mini Bread"><h3>Mini Bread</h3><p>Rs.20</p></div>
+        <div class="product-card"><img src="pics/half-bread.png" alt="Half Bread"><h3>Half Bread</h3><p>Rs.30</p></div>
+      </div>
+    </div>
+
+    <!-- Cream Items -->
+    <div class="category-section">
+      <h2>Cream Items</h2>
+      <div class="product-grid">
+        <div class="product-card"><img src="pics/cream-roll.jpg" alt="Cream Roll"><h3>Cream Roll</h3><p>Rs.20</p></div>
+        <div class="product-card"><img src="pics/soft-roll.jpg" alt="soft Roll"><h3>soft-roll Roll</h3><p>Rs.15</p></div>
+        <div class="product-card"><img src="pics/cut-piece.jpg" alt="Cut Piece"><h3>Cut Piece</h3><p>Rs.30</p></div>
+        <div class="product-card"><img src="pics/cream-donut.jpg" alt="Cream Donut"><h3>Cream Donut</h3><p>Rs.45</p></div>
+        <div class="product-card"><img src="pics/hotdog.webp" alt="Hotdog"><h3>Hotdog</h3><p>Rs.50</p></div>
+      </div>
+    </div>
+
+    <!-- Chocolate Items -->
+    <div class="category-section">
+      <h2>Chocolate Items</h2>
+      <div class="product-grid">
+        <div class="product-card"><img src="pics/chocolate-cp.png" alt="Cut-Jam"><h3>Cut-Jam</h3><p>Rs.40</p></div>
+        <div class="product-card"><img src="pics/danish.jpeg" alt="Danish Sweet"><h3>Danish Sweet</h3><p>Rs.45</p></div>
+        <div class="product-card"><img src="pics/chocolate-donut.jpg" alt="Chocolate Donut"><h3>Chocolate Donut</h3><p>Rs.50</p></div>
+      </div>
+    </div>
+
+    <!-- Puff Items -->
+    <div class="category-section">
+      <h2>Puff Items</h2>
+      <div class="product-grid">
+        <div class="product-card"><img src="pics/puff.jpg" alt="Puff"><h3>Puff</h3><p>Rs.20</p></div>
+        <div class="product-card"><img src="pics/puff1.webp" alt="Mini Puff"><h3>Mini Puff</h3><p>Rs.15</p></div>
+        <div class="product-card"><img src="pics/traingular-puff.webp" alt="Triangular Puff"><h3>Triangular Puff</h3><p>Rs.25</p></div>
+        <div class="product-card"><img src="pics/til-puff.jpg" alt="Til Puff"><h3>Til Puff</h3><p>Rs.30</p></div>
+         <div class="product-card"><img src="pics/sweet-heart.jpg" alt="Sweet heart"><h3>sweet-heart</h3><p>Rs.30</p></div>
+      </div>
+    </div>
+
+    <!-- Biscuit Items -->
+    <div class="category-section">
+      <h2>Biscuit Items</h2>
+      <div class="product-grid">
+        <div class="product-card"><img src="pics/biscuit.jpg" alt="Coconut"><h3>Coconut Biscuit</h3><p>Rs.10</p></div>
+        <div class="product-card"><img src="pics/biscuit.jpg" alt="Chocolate"><h3>Chocolate Biscuit</h3><p>Rs.15</p></div>
+        <div class="product-card"><img src="pics/biscuit.jpg" alt="Badam"><h3>Badam Biscuit</h3><p>Rs.20</p></div>
+        <div class="product-card"><img src="pics/biscuit.jpg" alt="Salty"><h3>Salty Biscuit</h3><p>Rs.10</p></div>
+        <div class="product-card"><img src="pics/biscuit.jpg" alt="Recky"><h3>Recky Biscuit</h3><p>Rs.12</p></div>
+         <div class="product-card"><img src="pics/biscuit.jpg" alt="July"><h3>July Biscuit</h3><p>Rs.12</p></div>
+      </div>
+    </div>
+
+    <!-- Cake Items -->
+    <div class="category-section">
+      <h2>Cake Items</h2>
+      <div class="product-grid">
+        <div class="product-card"><img src="pics/cupcake.jpg" alt="Cupcake"><h3>Cupcake</h3><p>Rs.25</p></div>
+        <div class="product-card"><img src="pics/cake.webp" alt="Birthday Cake"><h3>Birthday Cake</h3><p>Rs.500</p></div>
+        <div class="product-card"><img src="pics/banana-donut.jpg" alt="Banana Cake"><h3>Banana Cake</h3><p>Rs.80</p></div>
+        <div class="product-card"><img src="pics/muffin.jpg" alt="Muffins"><h3>Muffins</h3><p>Rs.35</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <h2>Contact Us</h2>
+     <p>Email: gardeniabakeryUdhyog@gmail.com | Phone: +977-9844244214</p>
+    <p>&copy; 2025 Gardenia Bakery. All rights reserved.</p>
+  </footer>
+</body>
+</html>
